@@ -1,5 +1,7 @@
 # borgesdev
 
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31sdxq4lcboyfp6ue7htg3lifrxe&theme=spotify&username=off)
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/borgesz7kk) 
 
